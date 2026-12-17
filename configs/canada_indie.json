@@ -1,0 +1,27 @@
+{
+  "_comment": "Unified Canada Indie Music Discovery Crawler (Canadian Beats + Spill Magazine)",
+  "canada_indie": {
+    "searchName": "Canada Indie Discovery",
+    "maxArticleAgeDays": 7,
+    "freshWindowDays": 7,
+    "timeoutMs": 12000,
+    "sites": [
+      {
+        "name": "Canadian Beats",
+        "pageUrl": "https://canadianbeats.ca/category/reviews/",
+        "wpJsonUrl": "https://canadianbeats.ca/wp-json/wp/v2/posts?categories=14977&per_page=12&_fields=date,link,title",
+        "parser": "canadian_beats",
+        "defaultType": "single",
+        "enabled": true
+      },
+      {
+        "name": "Spill Magazine",
+        "pageUrl": "https://spillmagazine.com/category/new-music/",
+        "wpJsonUrl": "https://spillmagazine.com/wp-json/wp/v2/posts?categories=739,3,1023,796&per_page=15&_fields=date,link,title,categories",
+        "parser": "spill_magazine",
+        "defaultType": "single",
+        "enabled": true
+      }
+    ]
+  }
+}
